@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/backend/">
+    <Project Path="src/backend/MyRecipyBook.API/MyRecipyBook.API.csproj" Id="04575aae-4914-4e2a-908f-bfcfbae87e51" />
+    <Project Path="src/backend/MyRecipyBook.Application/MyRecipyBook.Application.csproj" Id="1c987b4d-c9ab-4e91-8d32-fdf12718e188" />
+    <Project Path="src/backend/MyRecipyBook.Domain/MyRecipyBook.Domain.csproj" Id="1967ca28-3e38-489d-97d5-5110c7781628" />
+    <Project Path="src/backend/MyRecipyBook.Infrastructure/MyRecipyBook.Infrastructure.csproj" Id="ba8ea469-d62c-47d0-b91c-841996f2b8aa" />
+  </Folder>
+  <Folder Name="/src/mobile/" />
+  <Folder Name="/src/shared/" />
+  <Folder Name="/tests/">
+    <Project Path="src/shared/MyrecipyBook.Comunication/MyrecipyBook.Comunication.csproj" Id="066344a2-6406-4700-8f55-432a409b655a" />
+    <Project Path="src/shared/MyRecipyBook.Exceptions/MyRecipyBook.Exceptions.csproj" Id="3bb3b026-25ca-4e95-8bfe-1bf00e180876" />
+  </Folder>
+</Solution>
